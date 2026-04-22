@@ -45,7 +45,7 @@ export default function App() {
         <Route path="/profile" element={<ProfilePage />} />
       </Route>
 
-      <Route path="*" element={<Navigate to="/welcome" replace />} />
+      <Route path="*" element={<Navigate to="/splash" replace />} />
     </Routes>
   );
 }
